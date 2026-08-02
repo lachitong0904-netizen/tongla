@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <!-- Khai báo mã hóa tiếng Việt chuẩn UTF-8 -->
+    <meta charset="UTF-8">
+    
+    <!-- Giúp giao diện co giãn chuẩn trên điện thoại di động (Responsive) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Đoạn mô tả hiển thị trên Google Search (Tối ưu SEO) -->
+    <meta name="description" content="Trang web hồ sơ cá nhân chuyên nghiệp của một Lập trình viên Web tương lai.">
+    
+    <title>Hồ Sơ Cá Nhân - Lập Trình Viên Web</title>
+</head>
+<body>
+
+    <!-- ==================== 1. ĐẦU TRANG (HEADER) ==================== -->
+    <header>
+        <h1>Nguyễn Văn A</h1>
+        <p><em>Lập Trình Viên Web Tương Lai (Front-End Developer)</em></p>
+        
+        <!-- Thanh điều hướng / Menu chính của trang web -->
+        <nav>
+            <ul>
+                <li><a href="#gioi-thieu">Giới Thiệu</a></li>
+                <li><a href="#ky-nang">Kỹ Năng</a></li>
+                <li><a href="#du-an">Dự Án</a></li>
+                <li><a href="#lien-he">Liên Hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- ==================== 2. NỘI DUNG CHÍNH (MAIN) ==================== -->
+    <main>
+
+        <!-- PHẦN 1: GIỚI THIỆU BẢN THÂN -->
+        <section id="gioi-thieu">
+            <h2>Giới Thiệu Bản Thân</h2>
+            <img src="https://picsum.photos/200/200" alt="Ảnh đại diện cá nhân" width="150">
+            <p>
+                Xin chào! Tôi là một người yêu thích công nghệ và đang trên hành trình chinh phục nghề 
+                <strong>Lập trình Web</strong>. Tôi tin rằng với sự kiên trì và thực hành mỗi ngày, 
+                tôi sẽ tạo ra những trang web hữu ích cho cộng đồng.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- PHẦN 2: KỸ NĂNG & LỘ TRÌNH HỌC TẬP -->
+        <section id="ky-nang">
+            <h2>Kỹ Năng & Lộ Trình Học Tập</h2>
+            
+            <h3>Cơ bản (Đang học):</h3>
+            <ul>
+                <li><strong>HTML5:</strong> Đã nắm vững cấu trúc chuẩn và các thẻ ngữ nghĩa.</li>
+                <li><strong>CSS3:</strong> Chuẩn bị học trang trí giao diện và màu sắc.</li>
+                <li><strong>JavaScript:</strong> Mục tiêu tiếp theo để tạo tương tác sinh động.</li>
+            </ul>
+
+            <h3>Thời khóa biểu thực hành:</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Khung giờ</th>
+                        <th>Nội dung học</th>
+                        <th>Mục tiêu</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Buổi tối (20h - 21h)</td>
+                        <td>Gõ code HTML & CSS</td>
+                        <td>Tự làm 1 giao diện/ngày</td>
+                    </tr>
+                    <tr>
+                        <td>Cuối tuần</td>
+                        <td>Đọc tài liệu & Làm dự án</td>
+                        <td>Hoàn thiện Hồ sơ cá nhân</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- PHẦN 3: DỰ ÁN ĐÃ LÀM -->
+        <section id="du-an">
+            <h2>Dự Án Đã Hoàn Thành</h2>
+            <ol>
+                <li>
+                    <strong>Trang web "Hello World" đầu tiên:</strong> 
+                    <a href="index.html" target="_blank">Xem dự án</a>
+                </li>
+                <li>
+                    <strong>Trang web Tin tức đơn giản:</strong> Sử dụng các thẻ tiêu đề, bảng và hình ảnh.
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- PHẦN 4: FORM LIÊN HỆ -->
+        <section id="lien-he">
+            <h2>Gửi Lời Nhắn Cho Tôi</h2>
+            <form action="#" method="POST">
+                <p>
+                    <label for="fullname">Họ và tên:</label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="Nhập họ tên của bạn..." required>
+                </p>
+
+                <p>
+                    <label for="email">Địa chỉ Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                </p>
+
+                <p>
+                    <label for="message">Lời nhắn:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40" placeholder="Viết nội dung tại đây..."></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Gửi Tin Nhắn</button>
+                    <button type="reset">Xóa Làm Lại</button>
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- ==================== 3. CHÂN TRANG (FOOTER) ==================== -->
+    <footer>
+        <p>&copy; 2026 Nguyễn Văn A. Tất cả quyền được bảo lưu.</p>
+        <p>
+            Theo dõi tôi tại: 
+            <a href="https://facebook.com" target="_blank">Facebook</a> | 
+            <a href="https://github.com" target="_blank">GitHub</a>
+        </p>
+    </footer>
+
+</body>
+</html>
